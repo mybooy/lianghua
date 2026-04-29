@@ -1,0 +1,9 @@
+aiohttp
+ccxt
+matplotlib
+numpy
+polars
+python-dotenv
+scikit-learn
+torch
+websockets
